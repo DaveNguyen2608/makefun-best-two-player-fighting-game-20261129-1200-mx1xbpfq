@@ -1,0 +1,6 @@
+[
+  { "name": "1-bellwether.jpg", "query": "?shot=start&seed=1" },
+  { "name": "2-the-clash.jpg", "query": "?shot=play&seed=1" },
+  { "name": "3-last-bell.jpg", "query": "?shot=end&seed=1" },
+  { "name": "4-range-test.jpg", "query": "?shot=range&seed=1" }
+]
