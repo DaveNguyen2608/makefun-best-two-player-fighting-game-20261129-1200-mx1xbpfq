@@ -1,3 +1,9 @@
+<!-- make.fun badges -->
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/DaveNguyen2608/makefun-best-two-player-fighting-game-20261129-1200-mx1xbpfq/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/DaveNguyen2608/makefun-best-two-player-fighting-game-20261129-1200-mx1xbpfq/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+<!-- /make.fun badges -->
+
 # Bellwether
 
 Offline two-player duel in a hand-drawn brass observatory. Open `game/index.html` in desktop Chrome; no server, downloads, or dependencies required.
